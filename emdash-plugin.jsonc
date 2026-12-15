@@ -1,0 +1,29 @@
+{
+	"$schema": "./node_modules/@emdash-cms/plugin-cli/schemas/emdash-plugin.schema.json",
+
+	"slug": "lucideseo",
+	// Placeholder: set LucideSEO's Atmosphere (Bluesky) account DID before the first publish. It is pinned then.
+	"publisher": "did:plc:aaaaaaaaaaaaaaaaaaaaaaaa",
+
+	"license": "MIT",
+	"author": { "name": "LucideSEO", "url": "https://lucideseo.com" },
+	"security": { "url": "https://github.com/lucideseo/emdash-plugin/security/advisories/new" },
+	"description": "Bring pages approved in LucideSEO into EmDash as drafts, and tell LucideSEO where they went live.",
+	"repo": "https://github.com/lucideseo/emdash-plugin",
+
+	// Trust contract. content:read for the publish hook and public URLs, content:write to create drafts,
+	// schema:read to find the collection's title and body fields. The only network destination is
+	// LucideSEO's MCP server, which the API key in this plugin's settings authorizes.
+	"capabilities": ["content:read", "content:write", "schema:read", "network:request"],
+	"allowedHosts": ["mcp.lucideseo.com"],
+	"storage": {},
+
+	"admin": {
+		"pages": [{ "path": "/settings", "label": "LucideSEO", "icon": "chart-line" }],
+		"settingsSchema": {
+			"apiKey": { "type": "secret", "label": "LucideSEO API key" },
+			"collection": { "type": "string", "label": "Collection", "default": "posts" },
+			"autoSync": { "type": "boolean", "label": "Check for approved pages every hour", "default": true },
+		},
+	},
+}

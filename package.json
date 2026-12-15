@@ -1,0 +1,62 @@
+{
+	"name": "lucideseo-emdash-plugin",
+	"version": "1.0.0",
+	"description": "Bring pages approved in LucideSEO into EmDash as drafts, and tell LucideSEO where they went live.",
+	"private": true,
+	"type": "module",
+	"license": "MIT",
+	"author": "LucideSEO (https://lucideseo.com)",
+	"homepage": "https://lucideseo.com",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/lucideseo/emdash-plugin.git"
+	},
+	"keywords": [
+		"emdash",
+		"emdash-plugin",
+		"seo",
+		"aeo",
+		"ai-search",
+		"content",
+		"lucideseo"
+	],
+	"packageManager": "npm@10.9.8",
+	"main": "dist/index.mjs",
+	"exports": {
+		".": {
+			"import": "./dist/index.mjs",
+			"types": "./dist/index.d.mts"
+		},
+		"./sandbox": "./dist/plugin.mjs"
+	},
+	"files": [
+		"dist",
+		"emdash-plugin.jsonc"
+	],
+	"scripts": {
+		"validate": "emdash-plugin validate",
+		"build": "emdash-plugin build",
+		"dev": "emdash-plugin dev",
+		"typecheck": "tsc --noEmit",
+		"test": "emdash-plugin validate && vitest run",
+		"bundle": "emdash-plugin bundle",
+		"login": "emdash-plugin login",
+		"publish": "emdash-plugin publish",
+		"release:setup": "emdash-plugin release setup"
+	},
+	"peerDependencies": {
+		"emdash": ">=0.12.0"
+	},
+	"devDependencies": {
+		"@astrojs/react": "^7.1.0",
+		"@emdash-cms/auth-atproto": "^0.2.55",
+		"@emdash-cms/plugin-cli": "0.13.9",
+		"@emdash-cms/plugin-test": "^0.2.6",
+		"astro": "^6.4.8",
+		"emdash": "^1.0.0",
+		"react": "^19.3.1",
+		"react-dom": "^19.3.1",
+		"typescript": "^5.9.0",
+		"vitest": "^4.1.0"
+	}
+}
