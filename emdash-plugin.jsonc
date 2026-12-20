@@ -7,7 +7,7 @@
 
 	"license": "MIT",
 	"author": { "name": "LucideSEO", "url": "https://lucideseo.com" },
-	"security": { "url": "https://github.com/lucideseo/emdash-plugin/security/advisories/new" },
+	"security": { "email": "hello@lucideseo.com" },
 	"description": "Bring pages approved in LucideSEO into EmDash as drafts, and tell LucideSEO where they went live.",
 	"repo": "https://github.com/lucideseo/emdash-plugin",
 
