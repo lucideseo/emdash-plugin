@@ -2,8 +2,8 @@
 	"$schema": "./node_modules/@emdash-cms/plugin-cli/schemas/emdash-plugin.schema.json",
 
 	"slug": "lucideseo",
-	// Placeholder: set LucideSEO's Atmosphere (Bluesky) account DID before the first publish. It is pinned then.
-	"publisher": "did:plc:aaaaaaaaaaaaaaaaaaaaaaaa",
+	// LucideSEO's Atmosphere (Bluesky) account, @lucideseo.bsky.social. Pinned on the first publish: the DID, not the handle.
+	"publisher": "did:plc:jmbivhkdpv2xyjhj2vhsc3lk",
 
 	"license": "MIT",
 	"author": { "name": "LucideSEO", "url": "https://lucideseo.com" },
